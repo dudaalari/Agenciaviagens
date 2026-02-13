@@ -1,10 +1,10 @@
 # Agencia Viagem ✈️
  
 <p *align="center">
-  <img src="Layout_viagens.pdf" alt="Preview do Projeto Agencia Viagem" width="100%">
+  <img src="img/Captura de tela 2026-02-13 153913.png" alt="Preview do Projeto Agencia Viagem" width="100%">
 </p>
 
-## 💻 Sobre o Projeto
+## 💻 Sobre o Projeto   q
 
 O **Agencia de Viagem** é uma Landing Page moderna e responsiva desenvolvida com foco em **SEO (Search Engine Optimization)** e boas práticas de Front-end. O projeto simula uma página desenvolvida para divulgar viagens e intercâmbios.
 
